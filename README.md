@@ -87,7 +87,7 @@
     <td>
       <br/>
       ⬡ &nbsp; (A)Log<br/><br/>
-      Sistema de backlog pessoal criado para catalogar filmes, séries, livros, mangás e desenhos em um só lugar, reunindo informações em tempo real com IA, notas personalizadas e acompanhamento completo.
+      Sistema de backlog criado para catalogar filmes, séries, livros, mangás e desenhos em um só lugar, reunindo informações em tempo real com IA, notas personalizadas e acompanhamento completo.
       <br/><br/>
       <sub><code>Em Desenvolvimento</code> &nbsp;·&nbsp; <code>Google AI Studio</code> &nbsp;·&nbsp; <code>Vibe Coding</code></sub>
       <br/><br/>
