@@ -110,3 +110,15 @@
     </td>
   </tr>
 </table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td align="center">
+      <br/>
+      ◈ &nbsp; <code>Última atualização · 07/12/2026 às 11:45</code> &nbsp; ◈
+      <br/><br/>
+    </td>
+  </tr>
+</table>
