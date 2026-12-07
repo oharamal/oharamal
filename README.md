@@ -20,7 +20,7 @@
 
 <table width="100%">
   <tr>
-    <td width="64%" valign="middle">
+    <td>
       <br/>
       ▸ &nbsp; Estagiário de Suporte de TI na UNESP<br/><br/>
       ▸ &nbsp; Graduando em Ciência de Dados na UNIVESP<br/><br/>
@@ -29,49 +29,54 @@
       ▸ &nbsp; Explorando Vibe Coding e o ecossistema de IA do Google<br/>
       <br/>
     </td>
-    <td width="36%" align="center" valign="middle">
-      <!-- Substitua "seu-gif.gif" pelo nome do arquivo enviado ao repositório ou link direto do GIF -->
-      <img src="seu-gif.gif" width="230" alt="amaral gif" />
+  </tr>
+</table>
+
+<br/>
+
+### ✦ Estudos
+
+<table width="100%">
+  <tr>
+    <td width="32%" align="center" valign="top">
+      <br/>
+      <sub>◈ &nbsp; graduação</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Ci%C3%AAncia_de_Dados-UNIVESP-161B22?style=for-the-badge&logo=googlescholar&logoColor=C084FC&labelColor=0D1117" alt="Ciência de Dados UNIVESP" />
+      <br/><br/>
+    </td>
+    <td width="40%" align="center" valign="top">
+      <br/>
+      <sub>◈ &nbsp; curso livre · em andamento</sub><br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-Estudando-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117" alt="Estudando HTML5" /><br/>
+      <sub>↳ via</sub><br/>
+      <img src="https://img.shields.io/badge/freeCodeCamp-0D1117?style=for-the-badge&logo=freecodecamp&logoColor=F0F6FC" alt="freeCodeCamp" />
+      <img src="https://img.shields.io/badge/SoloLearn-0D1117?style=for-the-badge&logo=sololearn&logoColor=F0F6FC" alt="SoloLearn" />
+      <br/><br/>
+    </td>
+    <td width="28%" align="center" valign="top">
+      <br/>
+      <sub>◈ &nbsp; idiomas</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Duolingo-Ingl%C3%AAs-58CC02?style=for-the-badge&logo=duolingo&logoColor=white&labelColor=46A302" alt="Duolingo Inglês" />
+      <br/><br/>
     </td>
   </tr>
 </table>
 
 <br/>
 
-### ✦ Estudos & Ferramentas
+### ✦ Ferramentas
 
 <table width="100%">
   <tr>
-    <td width="30%">
-      ◈ &nbsp; Estudos<br/>
-      <sub><code>▰▰▱▱▱</code> &nbsp; graduação & extracurriculares</sub>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/Ci%C3%AAncia_de_Dados-UNIVESP-161B22?style=for-the-badge&logo=googlescholar&logoColor=C084FC&labelColor=0D1117" alt="Ciência de Dados UNIVESP" /><br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-Aprendendo-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117" alt="Aprendendo HTML5" /><br/>
-      <sub>↳ estudando por:</sub><br/>
-      <img src="https://img.shields.io/badge/freeCodeCamp-0D1117?style=for-the-badge&logo=freecodecamp&logoColor=F0F6FC" alt="freeCodeCamp" />
-      <img src="https://img.shields.io/badge/SoloLearn-0D1117?style=for-the-badge&logo=sololearn&logoColor=F0F6FC" alt="SoloLearn" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      ◈ &nbsp; Idiomas<br/>
-      <sub><code>✦</code> &nbsp; prática diária</sub>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/Duolingo-Ingl%C3%AAs-58CC02?style=for-the-badge&logo=duolingo&logoColor=white&labelColor=46A302" alt="Duolingo Inglês" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      ◈ &nbsp; IA & Vibe Coding<br/>
-      <sub><code>✦</code> &nbsp; criação de projetos</sub>
-    </td>
-    <td>
+    <td align="center">
+      <br/>
+      <sub>◈ &nbsp; IA & Vibe Coding</sub><br/><br/>
       <img src="https://img.shields.io/badge/Google_AI_Studio-0D1117?style=for-the-badge&logo=googlegemini&logoColor=C084FC" alt="Google AI Studio" />
+      &nbsp;
       <img src="https://img.shields.io/badge/Google_Antigravity-0D1117?style=for-the-badge&logo=google&logoColor=C084FC" alt="Google Antigravity" />
-      <img src="https://img.shields.io/badge/%E2%9C%A6-Vibe_Coding-0D1117?style=for-the-badge&labelColor=A855F7" alt="Vibe Coding" />
+      &nbsp;
+      <img src="https://img.shields.io/badge/NotebookLM-0D1117?style=for-the-badge&logo=notebooklm&logoColor=C084FC" alt="NotebookLM" />
+      <br/><br/>
     </td>
   </tr>
 </table>
@@ -82,20 +87,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td>
       <br/>
       ⬡ &nbsp; Sistema de Backlog<br/><br/>
       Projeto pessoal sendo criado via Vibe Coding no Google AI Studio, pensado para organizar e acompanhar conteúdos com visual limpo e prático.
       <br/><br/>
       <sub><code>◈ em desenvolvimento</code> &nbsp;·&nbsp; <code>Google AI Studio</code> &nbsp;·&nbsp; <code>Vibe Coding</code></sub>
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <br/>
-      ⬡ &nbsp; Apps com IA do Google<br/><br/>
-      Desenvolvimento de outros aplicativos e utilitários pessoais explorando Vibe Coding junto ao pacote de ferramentas de IA do Google.
-      <br/><br/>
-      <sub><code>◈ experimentação</code> &nbsp;·&nbsp; <code>AI Studio</code> &nbsp;·&nbsp; <code>Antigravity</code></sub>
       <br/><br/>
     </td>
   </tr>
@@ -113,8 +110,8 @@
   <img src="https://img.shields.io/badge/Gmail-guiamaralcevada%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=C084FC&labelColor=161B22" alt="Gmail" />
 </a>
 
-<br/><br/>
+<br/><br/><br/>
 
-<sub>◈ &nbsp; amaral &nbsp; ◈</sub>
+<img src="./see-you-space-cowboy.png" width="440" alt="See You Space Cowboy..." />
 
 </div>
