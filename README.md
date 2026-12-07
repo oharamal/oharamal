@@ -117,7 +117,7 @@
   <tr>
     <td align="center">
       <br/>
-      ◈ &nbsp; <code>Última atualização · 07/12/2026 às 11:45</code> &nbsp; ◈
+      ◈ &nbsp; <code>Última atualização · 07/12/2026 às 11:49</code> &nbsp; ◈
       <br/><br/>
     </td>
   </tr>
