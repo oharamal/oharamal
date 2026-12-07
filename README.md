@@ -104,8 +104,8 @@
     <td>
       <br/>
       ▸ &nbsp; <a href="https://wa.me/5518998088655"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" align="absmiddle" /></a><br/><br/>
-      ▸ &nbsp; <a href="https://www.instagram.com/ohamarals/"><img src="https://img.shields.io/badge/Instagram-%40ohamarals-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161B22" alt="Instagram" align="absmiddle" /></a><br/><br/>
-      ▸ &nbsp; <a href="mailto:guiamaralcevada@gmail.com"><img src="https://img.shields.io/badge/Gmail-guiamaralcevada%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Gmail" align="absmiddle" /></a><br/>
+      ▸ &nbsp; <a href="https://www.instagram.com/ohamarals/"><img src="https://img.shields.io/badge/Instagram-%40ohamarals-161B22?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram" align="absmiddle" /></a><br/><br/>
+      ▸ &nbsp; <a href="mailto:guiamaralcevada@gmail.com"><img src="https://img.shields.io/badge/Gmail-guiamaralcevada%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Gmail" align="absmiddle" /></a><br/>
       <br/>
     </td>
   </tr>
