@@ -38,24 +38,25 @@
 
 <table width="100%">
   <tr>
-    <td width="32%" align="center" valign="top">
+    <td width="30%" align="center" valign="top">
       <br/>
-      <sub>◈ &nbsp; graduação</sub><br/><br/>
+      ◈ &nbsp; GRADUAÇÃO<br/><br/>
       <img src="https://img.shields.io/badge/Ci%C3%AAncia_de_Dados-UNIVESP-161B22?style=for-the-badge&logo=googlescholar&logoColor=C084FC&labelColor=0D1117" alt="Ciência de Dados UNIVESP" />
       <br/><br/>
     </td>
-    <td width="40%" align="center" valign="top">
+    <td width="42%" align="center" valign="top">
       <br/>
-      <sub>◈ &nbsp; curso livre · em andamento</sub><br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-Estudando-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117" alt="Estudando HTML5" /><br/>
-      <sub>↳ via</sub><br/>
+      ◈ &nbsp; EXTRACURRICULAR<br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-Estudando-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117" alt="HTML5 Estudando" /><br/><br/>
+      ↓ &nbsp; VIA<br/><br/>
       <img src="https://img.shields.io/badge/freeCodeCamp-0D1117?style=for-the-badge&logo=freecodecamp&logoColor=F0F6FC" alt="freeCodeCamp" />
+      &nbsp;
       <img src="https://img.shields.io/badge/SoloLearn-0D1117?style=for-the-badge&logo=sololearn&logoColor=F0F6FC" alt="SoloLearn" />
       <br/><br/>
     </td>
     <td width="28%" align="center" valign="top">
       <br/>
-      <sub>◈ &nbsp; idiomas</sub><br/><br/>
+      ◈ &nbsp; IDIOMAS<br/><br/>
       <img src="https://img.shields.io/badge/Duolingo-Ingl%C3%AAs-58CC02?style=for-the-badge&logo=duolingo&logoColor=white&labelColor=46A302" alt="Duolingo Inglês" />
       <br/><br/>
     </td>
@@ -70,7 +71,7 @@
   <tr>
     <td align="center">
       <br/>
-      <sub>◈ &nbsp; IA & Vibe Coding</sub><br/><br/>
+      ◈ &nbsp; IA & VIBE CODING<br/><br/>
       <img src="https://img.shields.io/badge/Google_AI_Studio-0D1117?style=for-the-badge&logo=googlegemini&logoColor=C084FC" alt="Google AI Studio" />
       &nbsp;
       <img src="https://img.shields.io/badge/Google_Antigravity-0D1117?style=for-the-badge&logo=google&logoColor=C084FC" alt="Google Antigravity" />
@@ -109,9 +110,13 @@
 <a href="mailto:guiamaralcevada@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-guiamaralcevada%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=C084FC&labelColor=161B22" alt="Gmail" />
 </a>
-
-<br/><br/><br/>
-
-<img src="./see-you-space-cowboy.png" width="440" alt="See You Space Cowboy..." />
+&nbsp;
+<a href="https://www.instagram.com/ohamarals/">
+  <img src="https://img.shields.io/badge/Instagram-%40ohamarals-0D1117?style=for-the-badge&logo=instagram&logoColor=C084FC&labelColor=161B22" alt="Instagram" />
+</a>
+&nbsp;
+<a href="https://wa.me/5518998088655">
+  <img src="https://img.shields.io/badge/WhatsApp-Chat-0D1117?style=for-the-badge&logo=whatsapp&logoColor=C084FC&labelColor=161B22" alt="WhatsApp" />
+</a>
 
 </div>
